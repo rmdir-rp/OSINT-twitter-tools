@@ -3,13 +3,10 @@
 ### [](#twitter)Twitter
 | Name of Tool | Link |
 | --- | --- |
-AccountAnalysis	 |  https://accountanalysis.app 
 Affinit Tweet	 | https://affinitweet.com
 Ads Twitter  |	https://ads.twitter.com/transparency
 AllDeletedTweets From Politicians  | https://politwoops.com/countries
-AllMyTweets	 | https://www.allmytweets.net/connect 
 Aware Online Twitter Search  | http://www.aware-online.com/en/osint-tools/twitter-search-tool
-BirdIQ  |	https://birdiq.net/twitter-search
 Birdwatcher	 | https://awesomeopensource.com/project/michenriksen/birdwatcher
 Blue Nod	 | http://bluenod.com
 Botometer 	| https://botometer.iuni.iu.edu
@@ -41,6 +38,7 @@ Orbit Livasch	 | https://orbit.livasch.com
 Tweeplers	 | https://www.tweeplers.com/?cc=GB
 Twitter Stream	 | https://archive.org/details/twitterstream
 Wayback Tweets  |	https://waybacktweets.streamlit.app
+SeeDeleted (Wayback + archived Nitter/xcancel mirrors, free count & preview) | https://seedeleted.com
 FollowFly	 | http://followfly.co
 GetTwitterID	| http://gettwitterid.com
 Gigatweeter |	http://gigatweeter.com
